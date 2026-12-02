@@ -1,4 +1,3 @@
-```markdown
 # 🎓 ACTS QR Code-Based Event Attendance Monitoring & Records Management System
 
 <div align="center">
@@ -471,7 +470,7 @@ Contributions are welcome! Please follow these guidelines:
 
 ## 📄 License
 
-This project is developed for **ACTS (Asian College of Technology and Sciences)**. All rights reserved.
+This project is developed for **ACTS (Asian College of Technology and Sciences)** . All rights reserved.
 
 ---
 
@@ -488,7 +487,9 @@ This project is developed for **ACTS (Asian College of Technology and Sciences)*
 
 For issues, questions, or suggestions:
 
-- 📧 Email: [kylepro32chanel@gmail.com](mailto:kylepro32chanel@gmail.com)
+- 📧 Email: [support@acts.edu](mailto:support@acts.edu)
+- 🐛 Issues: [GitHub Issues](https://github.com/your-repo/issues)
+- 📖 Documentation: [Wiki](https://github.com/your-repo/wiki)
 
 ---
 
@@ -501,4 +502,3 @@ For issues, questions, or suggestions:
 *Streamlining attendance, one scan at a time.*
 
 </div>
-```
