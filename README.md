@@ -487,9 +487,7 @@ This project is developed for **ACTS (Asian College of Technology and Sciences)*
 
 For issues, questions, or suggestions:
 
-- 📧 Email: [support@acts.edu](mailto:support@acts.edu)
-- 🐛 Issues: [GitHub Issues](https://github.com/your-repo/issues)
-- 📖 Documentation: [Wiki](https://github.com/your-repo/wiki)
+- 📧 Email: kylepro32chanel@gmail.com
 
 ---
 
